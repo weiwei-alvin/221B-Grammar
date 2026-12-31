@@ -17,14 +17,12 @@ updated: 2026-12-14
 status: draft
 ---
 
-<div class="chapter-opener-page">
-
-<h1>第一章｜貝克街 221B 的午後</h1>
-
-<div class="chapter-subtitle">Workbook · 練習冊</div>
-
-<img src="assets/workbook-cover.svg" alt="練習冊封面" style="width:76%;display:block;margin-left:auto;margin-right:auto">
-
+<div style="height:92vh;display:flex;flex-direction:column;align-items:center;text-align:center">
+<div style="font-size:30pt;font-weight:bold;color:#2b2118;margin-top:4vh">英文文法：從結構到意義</div>
+<div style="font-size:14pt;color:#6b5320;margin-top:2vh">福爾摩斯連載 × 中譯英寫作</div>
+<img src="assets/workbook-cover.svg" style="width:82%;margin-top:3vh">
+<div style="font-size:15pt;color:#2b2118;margin-top:3vh">第一冊 · A2–B1 · Workbook</div>
+<div style="font-size:12pt;color:#6b5320;margin-top:auto;margin-bottom:3vh">戴良維 Alvin Dai</div>
 </div>
 
 <div style="page-break-before:always"></div>
