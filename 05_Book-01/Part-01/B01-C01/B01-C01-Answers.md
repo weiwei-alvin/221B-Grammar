@@ -95,3 +95,10 @@ Draft 2 不需要把每一句都改掉。保留清楚的句子，只修真正有
 
 **閱讀/寫作口訣**：  
 先找動詞 → 確認主詞 → 判斷有無從屬連接詞 → 分清主要/從屬 → 檢查句子是否完整。
+## 單字練習解答
+
+- VOC-A：A1 1-c、2-a、3-d、4-b。A2 arrangement、bill、reasonable。A3 folder、notebook。
+- VOC-B：B1 perceived、asserted、split。B2 arrangement、expect。B3 刪 to；two ways。
+- VOC-C 參考：1. He is an old acquaintance from school. 2. Isolate the problem first, then solve it. 3. The price is reasonable; let's split it. 開放問答接受合理替代表達。
+- 走出貝克街：預期詞彙證據 arrangement、reasonable、split、perceive、label 等自主出現；未出現不判定未學會，只記本次未取得證據。
+- 錯誤診斷：詞義混淆回單字條目提醒欄；搭配錯誤回句型／搭配欄；提取困難回 VOC-B 重練。
