@@ -17,13 +17,13 @@ updated: 2026-12-14
 status: draft
 ---
 
-<div style="height:90vh;display:flex;flex-direction:column;align-items:center;text-align:center;border:2.5pt double #2b2118;outline:0.75pt solid #2b2118;outline-offset:6pt;padding:3vh 4vw;box-sizing:border-box">
-<div style="font-size:11pt;letter-spacing:0.35em;color:#6b5320;margin-top:2vh">BAKER STREET · LONDON</div>
-<div style="font-size:34pt;font-weight:bold;color:#2b2118;margin-top:2vh;font-family:serif">221B 英文文法</div>
-<div style="font-size:13pt;color:#6b5320;margin-top:1.5vh">— 福爾摩斯連載 × 中譯英寫作 —</div>
-<img src="assets/workbook-cover.svg" style="width:78%;margin-top:2.5vh">
-<div style="font-size:14pt;color:#2b2118;margin-top:2.5vh;letter-spacing:0.15em">第一冊 · A2–B1 · Workbook</div>
-<div style="font-size:11pt;color:#6b5320;margin-top:auto;margin-bottom:2vh;letter-spacing:0.2em">戴良維 ALVIN DAI</div>
+<div style="height:90vh;display:flex;flex-direction:column;align-items:center;text-align:center;background:#0F3121;border:1.5pt solid #C3A36B;outline:0.5pt solid #C3A36B;outline-offset:6pt;padding:3vh 4vw;box-sizing:border-box">
+<div style="font-size:11pt;letter-spacing:0.35em;color:#C3A36B;margin-top:2vh">BAKER STREET · LONDON</div>
+<div style="font-size:34pt;font-weight:bold;color:#F2EBDD;margin-top:2vh;font-family:serif">221B 英文文法</div>
+<div style="font-size:13pt;color:#C3A36B;margin-top:1.5vh">推理的藝術，語言的結構</div>
+<img src="assets/cover-motif.svg" style="width:72%;margin-top:2.5vh">
+<div style="font-size:14pt;color:#F2EBDD;margin-top:2.5vh;letter-spacing:0.15em">第一冊 · A2–B1 · Workbook</div>
+<div style="font-size:11pt;color:#C3A36B;margin-top:auto;margin-bottom:2vh;letter-spacing:0.2em">戴良維 ALVIN DAI</div>
 </div>
 
 <div style="page-break-before:always"></div>
