@@ -23,11 +23,15 @@ status: draft
 
 <div class="chapter-subtitle">Workbook · 練習冊</div>
 
+<img src="assets/workbook-cover.svg" alt="練習冊封面" style="width:76%;display:block;margin-left:auto;margin-right:auto">
+
 </div>
 
 <div style="page-break-before:always"></div>
 
 ### 練習一：辨識四層樓梯
+
+> *福爾摩斯邊註：華生，你又把 fragment 當句子了。先找動詞。*
 
 標記層級：**Word / Phrase / Clause / Sentence**。
 
@@ -221,6 +225,8 @@ B3. 改錯。
 
 回答問題（完整句）：How do you organize your study notes?
 
+> *福爾摩斯邊註：寫完這題，房租就不用我提醒了。*
+
 ### 走出貝克街 Beyond Baker Street
 
 從故事英文走向真實英文。
@@ -229,3 +235,10 @@ B3. 改錯。
 - **In Your Life**：The app is reasonable in price, and my roommate and I split the cost.
 - **Your Turn**：寫 40–60 詞，介紹你和別人分攤或安排的一件事（房租、帳單、讀書計畫都可以），說明安排是否合理、你察覺到什麼改變。不指定用哪個單字。
 
+
+
+---
+
+**本章集章**：完成全部練習後，在格子裡畫上 221B 門牌。　☐
+
+*（練習冊裡藏著一個字母，32 章拼出一句話。第一章的字母，藏在福爾摩斯的邊註裡。）*
