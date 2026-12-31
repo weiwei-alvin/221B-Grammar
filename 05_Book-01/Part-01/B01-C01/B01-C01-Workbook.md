@@ -17,12 +17,13 @@ updated: 2026-12-14
 status: draft
 ---
 
-<div style="height:92vh;display:flex;flex-direction:column;align-items:center;text-align:center">
-<div style="font-size:30pt;font-weight:bold;color:#2b2118;margin-top:4vh">221B 英文文法</div>
-<div style="font-size:14pt;color:#6b5320;margin-top:2vh">福爾摩斯連載 × 中譯英寫作</div>
-<img src="assets/workbook-cover.svg" style="width:82%;margin-top:3vh">
-<div style="font-size:15pt;color:#2b2118;margin-top:3vh">第一冊 · A2–B1 · Workbook</div>
-<div style="font-size:12pt;color:#6b5320;margin-top:auto;margin-bottom:3vh">戴良維 Alvin Dai</div>
+<div style="height:90vh;display:flex;flex-direction:column;align-items:center;text-align:center;border:2.5pt double #2b2118;outline:0.75pt solid #2b2118;outline-offset:6pt;padding:3vh 4vw;box-sizing:border-box">
+<div style="font-size:11pt;letter-spacing:0.35em;color:#6b5320;margin-top:2vh">BAKER STREET · LONDON</div>
+<div style="font-size:34pt;font-weight:bold;color:#2b2118;margin-top:2vh;font-family:serif">221B 英文文法</div>
+<div style="font-size:13pt;color:#6b5320;margin-top:1.5vh">— 福爾摩斯連載 × 中譯英寫作 —</div>
+<img src="assets/workbook-cover.svg" style="width:78%;margin-top:2.5vh">
+<div style="font-size:14pt;color:#2b2118;margin-top:2.5vh;letter-spacing:0.15em">第一冊 · A2–B1 · Workbook</div>
+<div style="font-size:11pt;color:#6b5320;margin-top:auto;margin-bottom:2vh;letter-spacing:0.2em">戴良維 ALVIN DAI</div>
 </div>
 
 <div style="page-break-before:always"></div>
