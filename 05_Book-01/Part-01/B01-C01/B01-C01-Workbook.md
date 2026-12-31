@@ -29,6 +29,11 @@ status: draft
 
 <div style="page-break-before:always"></div>
 
+<!-- chapter-small -->
+
+<img src="assets/sovereign-1881.svg" alt="章首小圖" style="width:34%;display:block;margin-left:auto;margin-right:auto">
+
+
 ### 練習一：辨識四層樓梯
 
 > *福爾摩斯邊註：華生，你又把 fragment 當句子了。先找動詞。*
