@@ -32,23 +32,29 @@ status: draft
 
 標記層級：**Word / Phrase / Clause / Sentence**。
 
-1. `breakfast`
-2. `toast with jam`
-3. `My brother makes breakfast.`
-4. `a small café near the station`
-5. `The rain stopped at noon.`
+<div style="line-height:2.6">
 
-<div style="page-break-after:always"></div>
+1. `breakfast`　＿＿＿＿＿＿＿＿＿＿
+2. `toast with jam`　＿＿＿＿＿＿＿＿＿＿
+3. `My brother makes breakfast.`　＿＿＿＿＿＿＿＿＿＿
+4. `a small café near the station`　＿＿＿＿＿＿＿＿＿＿
+5. `The rain stopped at noon.`　＿＿＿＿＿＿＿＿＿＿
+
+</div>
 
 ### 練習二：主要還是從屬？
 
 標記 **Main** 或 **Sub**，並說明能不能獨立成句。
 
-1. `because the bus was late`
-2. `I will take the train`
-3. `when I got home`
-4. `but the toast is burnt`
-5. `She opened the window`
+<div style="line-height:2.6">
+
+1. `because the bus was late`　＿＿＿＿＿＿＿＿＿＿
+2. `I will take the train`　＿＿＿＿＿＿＿＿＿＿
+3. `when I got home`　＿＿＿＿＿＿＿＿＿＿
+4. `but the toast is burnt`　＿＿＿＿＿＿＿＿＿＿
+5. `She opened the window`　＿＿＿＿＿＿＿＿＿＿
+
+</div>
 
 <div style="page-break-after:always"></div>
 
